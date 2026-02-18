@@ -1,2 +1,2 @@
 # helloGit
-hello
+hello Git
